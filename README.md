@@ -6,6 +6,12 @@ A Flutter practice project covering core Flutter widgets and UI concepts through
 
 This repository contains hands-on practice examples built while learning Flutter UI development. Each file in `lib/widgets/` isolates one widget or layout concept — such as `Container`, `Row`/`Column`, `Stack`, `ListView`, `GridView`, dialogs, drawers, and navigation components — so it can be studied and run on its own.
 
+## Screenshots
+
+| Day19 UI | Form Example | Form Submitted |
+| --- | --- | --- |
+| ![Day19 UI](screenshots/day19-ui.png) | ![Form Example](screenshots/form-example.png) | ![Form Submitted](screenshots/form-submitted.png) |
+
 ## Widgets and Concepts Practiced
 
 **Layout**
@@ -88,7 +94,7 @@ flutter pub get
 flutter run
 ```
 
-Each file in `lib/widgets/` is a standalone practice example. To run a specific example, set its screen as the `home` widget in `main.dart`. Note: `main.dart` currently references a `profile_card.dart` example that is not included in this repository, so point `home` to one of the included examples before running.
+Each file in `lib/widgets/` is a standalone practice example. To run a specific example, set its screen as the `home` widget in `main.dart`. Note: `main.dart` currently sets the Day19 widget as the `home` widget.
 
 ## Author
 
